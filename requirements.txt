@@ -1,0 +1,7 @@
+# Required for core script
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Required only for Google Sheets integration (optional)
+google-auth>=2.28.0
+google-api-python-client>=2.120.0
